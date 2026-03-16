@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"lib": ["DOM", "ESNext"],
+		"target": "esnext",
+		"jsx": "react-jsx",
+
+		"declaration": true,
+		"declarationDir": "dist",
+		"sourceMap": true,
+
+		"allowSyntheticDefaultImports": true,
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+
+		"strict": true
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"name": "modern-material-table",
+	"version": "0.0.1",
+	"description": "Modern data table based on MaterialUI table",
+	"author": "Matúš Mrázik",
+	"license": "MIT",
+	"homepage": "https://github.com/matusmrazik/modern-material-table",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/matusmrazik/modern-material-table.git"
+	},
+	"keywords": [
+		"table",
+		"mui",
+		"material",
+		"material-ui",
+		"modern"
+	],
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.es.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"build": "npx rollup -c",
+		"lint": "npx eslint .",
+		"format": "npx prettier --write **/*.{js,jsx,ts,tsx,json,html,css}"
+	},
+	"dependencies": {},
+	"peerDependencies": {
+		"@emotion/react": "^11.14.0",
+		"@emotion/styled": "^11.14.0",
+		"@mui/icons-material": ">=7.3.0",
+		"@mui/material": ">=7.3.0",
+		"react": ">=18.3.0",
+		"react-dom": ">=18.3.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.0",
+		"@rollup/plugin-typescript": "^12.3.0",
+		"eslint": "^10.0.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-prettier": "^5.5.5",
+		"eslint-plugin-react": "^7.37.5",
+		"eslint-plugin-react-hooks": "^7.0.1",
+		"jiti": "^2.6.1",
+		"prettier": "^3.8.1",
+		"rollup": "^4.59.0",
+		"tslib": "^2.8.1",
+		"typescript": "^5.6.0",
+		"typescript-eslint": "^8.57.0"
+	},
+	"overrides": {
+		"eslint-plugin-react": {
+			"eslint": "$eslint"
+		},
+		"eslint-plugin-react-hooks": {
+			"eslint": "$eslint"
+		}
+	}
+}
