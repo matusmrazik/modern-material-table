@@ -8,11 +8,13 @@ export default defineConfig({
 			file: './dist/index.js',
 			format: 'commonjs',
 			sourcemap: true,
+			exports: 'named',
 		},
 		{
 			file: './dist/index.es.js',
 			format: 'esm',
 			sourcemap: true,
+			exports: 'named',
 		},
 	],
 	external: [
@@ -25,7 +27,7 @@ export default defineConfig({
 	],
 	plugins: [
 		typescriptPlugin({
-			exclude: '**/*.config.ts',
+			exclude: ['**/*.config.ts', './tests/**'],
 		}),
 	],
 });
